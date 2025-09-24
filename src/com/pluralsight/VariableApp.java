@@ -18,7 +18,7 @@ public class VariableApp {
         System.out.println("The year I started this class is " + StartYear);
         System.out.println("My middle initial is " + middleInitial);
         System.out.println("Do I have pets ? " + pets);
-        System.out.println("I hope you " + message);
+        System.out.println("I hope ypu " + message);
 
         int DaysinWeek = 7;
         double coffeePrice = 4.99;
